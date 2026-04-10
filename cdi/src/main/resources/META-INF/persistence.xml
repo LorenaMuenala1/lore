@@ -1,0 +1,23 @@
+<persistence>
+    <persistence-unit name = "avanzada">
+        <class>com.programacion.avanzada.db.Project</class>
+        <class>com.programacion.avanzada.db.Task</class>
+        <class>com.programacion.avanzada.db.User</class>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.Driver" value = "org.postgres.Driver"/>
+            <property name="jakarta.persistence.jdbc.url" value = "jdbc:postgresql://localhost:5432/practicas"/>
+            <property name="jakarta.persistence.jdbc.user" value = "postgres"/>
+            <property name="jakarta.persistence.jdbc.password" value = "lore"/>
+
+            <property name="jakarta.persistence.schema-generation-script-action" value = "create"/>
+            <property name="jakarta.persistence.schema-generation-script.create-target" value = "create.sql"/>
+
+            <property name="hibernate.show_sql" value = "true"/>
+            <property name="hibernate.format_sql" value = "true"/>
+            <property name="hibernate.highlight_sql" value = "true"/>
+
+    </properties>
+
+    </persistence-unit>
+</persistence>
